@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Haven</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #f5efe6, #e6d3b3);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(75, 46, 46, 0.95);
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    background-color: #4b2e2e;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+    color: #e6d3b3;
+    font-weight: bold;
+}
+.logo img{
+    width: 120px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.logo img:hover{
+    transform: scale(1.1) rotate(-2deg);
+}
+
+.nav-links a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d2b48c;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+}
+
+.hero-text {
+    max-width: 50%;
+    animation: fadeIn 1.5s;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    color: #4b2e2e;
+}
+
+.hero-text p {
+    margin: 20px 0;
+}
+
+.btn {
+    background: #6f4e37;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #4b2e2e;
+}
+
+.hero img {
+    width: 420px;
+    border-radius: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* FEATURES */
+.features {
+    text-align: center;
+    padding: 60px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: space-around;
+}
+
+.feature {
+    background: white;
+    padding: 25px;
+    width: 25%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+}
+
+/* MENU */
+.menu {
+    background: #e8dccd;
+    padding: 60px;
+    text-align: center;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu-item {
+    width: 25%;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: scale(1.05);
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* TESTIMONI */
+.testimoni {
+    padding: 60px;
+    text-align: center;
+}
+
+.testi-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.testi {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 30%;
+}
+
+/* FOOTER */
+.footer {
+    background: #4b2e2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* WHATSAPP FLOAT */
+.wa {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    animation: bounce 2s infinite;
+}
+
+/* ANIMASI */
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+}
+
+@keyframes bounce {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo img">
+    <img src="c:\Users\Safa Azzahra\Downloads\download (3).png">Kopi Kita</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Ngopi Santai, Hidup Lebih Nikmat</h1>
+        <p>Kopi premium dengan suasana cozy yang bikin kalian betah berjam-jam.</p>
+
+        <button class="btn">Explore Menu</button>
+
+        <a href="https://wa.me/6281234567890?text=Halo%20mau%20order%20kopi%20dong" target="_blank">
+            <button class="btn">Order via WhatsApp</button>
+        </a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+</section>
+
+<section class="features">
+    <h2>Kenapa Harus Kita?</h2>
+    <div class="feature-box">
+        <div class="feature">
+            <h3>☕ Premium Beans</h3>
+            <p>Biji kopi terbaik & fresh.</p>
+        </div>
+        <div class="feature">
+            <h3>🏡 Cozy Place</h3>
+            <p>Tempat nongkrong aesthetic.</p>
+        </div>
+        <div class="feature">
+            <h3>⚡ Fast Service</h3>
+            <p>Pelayanan cepat & ramah.</p>
+        </div>
+    </div>
+</section>
+
+<section class="menu">
+    <h2>Menu Favorit</h2>
+    <div class="menu-items">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+            <h3>Latte</h3>
+            <h1>Rp22.000</h1>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+            <h3>Espresso</h3>
+            <h1>Rp15.000</h1>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e">
+            <h3>Cappuccino</h3>
+            <h1>Rp20.000</h1>
+        </div>
+    </div>
+</section>
+
+<section class="testimoni">
+    <h2>Testimoni</h2>
+    <div class="testi-box">
+        <div class="testi">"Kopinya enak banget, vibesnya cozy!"</div>
+        <div class="testi">"Tempat favorit buat nongkrong 😍"</div>
+        <div class="testi">"Pelayanannya ramah!"</div>
+    </div>
+</section>
+
+<div class="footer">
+    <p>© 2026 Coffee Haven</p>
+</div>
+
+<a href="https://wa.me/6285648323608" class="wa">💬</a>
+
+</body>
+</html>
